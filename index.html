@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>APNAR NAAM KI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="stage">
+    <img class="opening" src="opening.jpg" alt="opening image" id="openingImage" onerror="if(this.dataset.tried){this.style.display='none'}else{this.dataset.tried=1;this.src='../image.jpeg'}">
+    <audio id="openingSong" src="opening_song.mp3" preload="auto"></audio>
+    <img class="decor" src="image.png" alt="decor" id="decorImage" onerror="this.style.display='none'">
+    <h1 class="title">Apnar Naam ki</h1>
+    <div class="card">
+      <input id="nameInput" placeholder="Type your name..." autocomplete="off" aria-label="Name input" />
+      <button id="checkBtn">Bolun</button>
+    </div>
+    <div id="result" class="result hidden" aria-live="polite">
+      <p id="message"></p>
+      <img id="akashGif" src="akash.gif" alt="akash gif" class="akash-gif" onerror="onAssetError('gif')">
+      <audio id="song" src="song.mp3" preload="auto"></audio>
+      <div id="controls" class="controls hidden">
+        <button id="playToggle">Play</button>
+      </div>
+      <div id="surgeryWrap" class="hidden">
+        <button id="surgeryBtn" class="surgery-btn">Apnar dorkar</button>
+      </div>
+    </div>
+    <div id="confetti" aria-hidden="true"></div>
+    <footer class="small">Place <code>akash.gif</code>, <code>song.mp3</code> and <code>image.png</code> into this folder, then open this file in your browser.</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
